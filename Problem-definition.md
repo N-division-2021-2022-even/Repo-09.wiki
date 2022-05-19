@@ -7,7 +7,7 @@ table 1: Questions and answers
 |1.|Should the device be semi-automatic or fully automatic?|Semi-automatic|YES|  |  |
 |2.|What will you use the bot for?|Irrigation and for spraying pesticides|  |YES|  |
 |3.|What is the budget?|Maximum 6000 rupees|  |  |YES|
-|4.|What are the required dimensions for the machine?|2ft*2ft*2ft|  |  |YES  |
+|4.|What are the required dimensions for the machine?|2ftX2ftX2ft|  |  |YES  |
 |5.|What is the size of the plant to carry out these processes?|Can vary between two sizes-15cm and 30 cm|  |  |YES|
 |6.|When do you want the product?|In two months|  |  |YES|
 |7.|What should be the shape of the product?|Cuboid|  |  |YES|
@@ -57,7 +57,7 @@ Table 5: Identified constraints:
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
 |1.|The maximum budget of the machine is 6000 rupees|
-|2.|The dimensions of the machine is 2ft*2ft*2ft|
+|2.|The dimensions of the machine is 2ftX2ftX2ft|
 |3.|The size of the plant to carry out these processes should vary between two sizes-15 and 30 cm|
 |4.|The building of the machine should be completed within 2 months|
 |5.|The capacity of the water tank and pesticide  is 500ml and 250 ml respectively.|
@@ -65,7 +65,7 @@ Table 5: Identified constraints:
 |7.|The machine should be refilled after every 10 attempts|
 |8.|The machine should travel atleast 15mts at stretch|
 ## Problem definition version 1.3:-
-Design a semi-automatic modern agricultural bot which is portable, user and eco-friendly  and which is a multipurpose machine used both at households and farms.The machine has a function of both irrigation and spraying pesticides to the plants and should display the quantity of the pesticide to be dispensed according to the size of the plants and the height of the nozzle is adjustable according to the size of the plants and which alarms the completion of work and indicates whether the machine is on or off. The dimension of the machine should be 2ft*2ft*2ft and the budget should not exceed 6000 rupees. The capacity of the water tank and pesticide  is 500ml and 250 ml respectively. The maximum weight of the machine should be 2-3 kgs and should be refilled after every 10 attempts and should travel a distance of atleast 15 mts at a stretch provided the size of the plant to carry out these processes should vary between two sizes-15 and 30 cm.
+Design a semi-automatic modern agricultural bot which is portable, user and eco-friendly  and which is a multipurpose machine used both at households and farms.The machine has a function of both irrigation and spraying pesticides to the plants and should display the quantity of the pesticide to be dispensed according to the size of the plants and the height of the nozzle is adjustable according to the size of the plants and which alarms the completion of work and indicates whether the machine is on or off. The dimension of the machine should be 2ftX2ftX2ft and the budget should not exceed 6000 rupees. The capacity of the water tank and pesticide  is 500ml and 250 ml respectively. The maximum weight of the machine should be 2-3 kgs and should be refilled after every 10 attempts and should travel a distance of atleast 15 mts at a stretch provided the size of the plant to carry out these processes should vary between two sizes-15 and 30 cm.
  
 
 
