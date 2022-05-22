@@ -21,7 +21,7 @@ table 1: Questions and answers
 |15.|Amount of pesticide to be stored in tank?|250 ml|  |  |YES|
 |16.|Do you want the height of the dispansor to be adjustable?|YES|  | YES |  |
 |17.|Where will the bot be used?|Multipurpose-irrigation in homes and pesticides spray in farms|YES|  |  |
-|18.|Does it indicate the completion of process and whether the machine is on or off?|  |YES|  |
+|18.|Does it indicate the completion of process and whether the machine is on or off?|YES|  |YES|  |
 ## Basic survey and requirements
 Table 2:Observation from a literature survey
 |SL.NO|Observations from surveys|Requirements|
