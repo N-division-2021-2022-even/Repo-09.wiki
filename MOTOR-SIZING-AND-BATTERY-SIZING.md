@@ -56,5 +56,7 @@ As we know, 1Nm=10.1971 kg-cm
 Therefore, 1.13865Nm=1.13865X10.1971=11.6109Kg-cm
 
 Therefore we will need a motor of 10 RPM
+### ADAPTER SIZING:-
+We will be using 12V,1A adapter for both the parts.
 
 
