@@ -32,7 +32,27 @@ therefore we require a dc motor of 60 rpm
 
 ## for screw mechanism:
 
-Vol
+Volume of slider=0.3 cm^3
+
+mass on slider =100g
+
+cofficient of friction=0.45
+
+density of arcrylic sheet=1.185 gm/cm^3
+
+mass of slider=0.355g
+
+total mass=100.355g
+
+Force=0.45X100.355=45.15=0.45N
+
+Torque=0.45X0.1=0.045Nm
+
+Torque in g-cm=0.45g-cm
+
+Therefore we require a dc motor of 200 rpm
+
+
 
 
 
