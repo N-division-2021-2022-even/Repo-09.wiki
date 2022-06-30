@@ -60,12 +60,19 @@ Torque in g-cm=1.063gm-cm
 Therefore we require a dc motor of 100 rpm
 
 # 2) Adapter sizing:
+
  For 30 and rpm motor:
+
 Maximum load current=300mA @12V
+
 No of dc motors=3
+
 therefore total current=300X3=900mA @12V
+
 Factor of safety=1.2
+
 Total current=1080 mA=1.08 A
+
 Hence we require a 12V 2A Adapter
 
 
