@@ -52,6 +52,8 @@ Torque in g-cm=0.45g-cm
 
 Therefore we require a dc motor of 200 rpm
 
+# 2
+
 
 
 
