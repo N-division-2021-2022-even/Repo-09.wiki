@@ -61,7 +61,7 @@ Therefore we require a dc motor of 100 rpm
 
 # 2) Adapter sizing:
 
- For 30 and rpm motor:
+ For 30 and 100 rpm motor:
 
 Maximum load current=300mA @12V
 
