@@ -1,62 +1,45 @@
 # 1) MOTOR SIZING
-### We will be using 2 dc motors for wheels and one dc motor for upper frame
-
-REQUIRED FORMULAE:-T=M X A X D/2 Where,
-
-T=torque
-
-M=mass
-
-A=acceleration
-
-D=diameter
-
-F=μmg
+### We will be using 2 dc motors for wheels and one dc motor for slider of the screw mechanism
 
 FOR WHEELS:-
+volume of the lower frame:30X20X10 = 6000cm^3
 
-Coeffecient of friction=0.4
+density of foam board=0.8g/cm^3
 
-Mass, M=1.25 Kg
+cofficient of friction between wheels and floor=0.35
 
-Diameter D=7.62cm=0.0762m
+weight of castor wheel=18g
 
-F=0.4X1.25X9.81=4.905 N
+motor mass=300g
 
-Torque, T= 4.905X0.0762/2=0.18688 Nm
+load=1250g
 
-Safety factor(FOS)=1.5
+mass of lower frame=0.8X6000=4800g
 
-therefore final torque, T=0.18688X1.5=0.2803 Nm
+total mass=6368 g
 
-As we know, 1Nm=10.1971 kg-cm
+F=6368X0.35=2228.8=2.2288
 
-Therefore, 0.2803Nm=0.2803X10.1971=2.858 Kg-cm
+Line of action=7.62 cm=0.0762m
 
-Therefore we will need a motor of 100 RPM
+torque=2.2288X0.0762=0.1698Nm
 
-FOR UPPER FRAME:-
+We know, 1Nm=10.197 gm
 
-Coeffecient of friction= 0.3
+therefore, torque= 0.1698X10.197=1.7314 g-cm
 
-Mass, M=0.172 Kg
+therefore we require a dc motor of 60 rpm
 
-Diameter D=30.48 cm=0.30m
+## for screw mechanism:
 
-F=0.3X0.172X9.81=0.5061 N
+Vol
 
-Torque, T= 0.5061X0.30/2=0.07591 Nm
 
-Safety factor(FOS)=1.5
 
-therefore final torque, T=0.7591X1.5=1.13865 Nm
 
-As we know, 1Nm=10.1971 kg-cm
 
-Therefore, 1.13865Nm=1.13865X10.1971=11.6109Kg-cm
 
-Therefore we will need a motor of 10 RPM
-### ADAPTER SIZING:-
-We will be using 12V,1A adapter for both the parts.
+
+
 
 
