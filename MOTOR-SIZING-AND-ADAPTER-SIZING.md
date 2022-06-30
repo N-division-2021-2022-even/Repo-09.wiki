@@ -24,11 +24,15 @@ Line of action=7.62 cm=0.0762m
 
 torque=2.2288X0.0762=0.1698Nm
 
+Factor of safety=1.5
+
+Total torque=0.1698×1.5=0.2547Nm
+
 We know, 1Nm=10.197 gm
 
-therefore, torque= 0.1698X10.197=1.7314 g-cm
+Torque in g-cm=2.5971gm-cm
 
-therefore we require a dc motor of 60 rpm
+Therefore we require a dc motor of 30 rpm
 
 ## for screw mechanism:
 
@@ -47,10 +51,13 @@ total mass=141.475g
 Force=0.45X141.475=63.663=0.63663N
 
 Torque=0.63663X0.1=0.06491Nm
+Factor of safety=1.5
+Total torque=0.0649×1.5=0.09735Nm
+We know, 1Nm=10.197 gm
 
-Torque in g-cm=0.649gm-cm
+Torque in g-cm=1.063gm-cm
 
-Therefore we require a dc motor of 150 rpm
+Therefore we require a dc motor of 100 rpm
 
 # 2) Adapter sizing:
 A) For 60rpm motor
